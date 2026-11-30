@@ -76,3 +76,11 @@ Công thức: Mifflin–St Jeor (BMR) × hệ số hoạt động, trừ hụt n
 - Theo dõi mức tạ các bài chính (squat, bench, row): giữ/tăng dù cân giảm nghĩa là đang mất mỡ chứ không mất cơ.
 - Ngủ đủ 7–8 giờ để tránh cortisol cao gây tích mỡ bụng.
 - Đánh giá lại sau 3 tuần: nếu vòng eo không đổi, giảm thêm 100–150 kcal; nếu mệt mỏi kéo dài, tăng lại 150 kcal.
+
+## Cập nhật theo InBody 30/11/2026
+
+Chi tiết: [inbody-2026-11-30.md](inbody-2026-11-30.md)
+- 64.3 kg, PBF 22.5% (hơi cao), SMM 27.9 kg, mỡ nội tạng mức 5, BMR 1447 kcal.
+- Mỡ dồn ở thân (180% chuẩn); nạc tay thấp (tay trái 84% — dưới chuẩn).
+- Giữ 2100 kcal / 140 g đạm. Thêm 2–3 set/tuần cho thân trên, ưu tiên bài một tay bắt đầu bằng tay trái.
+- Đo InBody lại ~28/12/2026, cùng máy, cùng điều kiện.
